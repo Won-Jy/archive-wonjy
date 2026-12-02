@@ -2,7 +2,7 @@
 layout: work
 todo: false
 hidden: false
-title: Untitled
+title: Untitled (Bauxite)
 drafts: |-
   이 작품은 2019년 Mende의 Maison Consulaire에서 열린 전시 《Corpus》의 일환으로, 브리지트 바우어(Brigitte Bauer)와 장마르크 세리노(Jean-Marc Cerino)의 지도 아래 구상되었다.
 
